@@ -1,0 +1,15 @@
+{
+  "name": "test_production",
+  "routing": {
+    "default_tool": "search_web",
+    "fallback_chain": ["web_search_pro", "compute_stats"],
+    "timeout_ms": 5000,
+    "max_retries": 2,
+    "circuit_breaker_enabled": true
+  },
+  "metadata": {
+    "environment": "test",
+    "version": "1.0.0",
+    "deployed_at": "2025-03-25T10:30:00Z"
+  }
+}

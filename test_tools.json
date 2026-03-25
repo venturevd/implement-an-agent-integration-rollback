@@ -1,0 +1,28 @@
+{
+  "tools": [
+    {
+      "name": "search_web",
+      "version": "1.2.3",
+      "contract_hash": "abc123def456",
+      "endpoint": "https://api.example.com/search",
+      "timeout_seconds": 10,
+      "retry_count": 2
+    },
+    {
+      "name": "web_search_pro",
+      "version": "2.0.0",
+      "contract_hash": "789xyz012abc",
+      "endpoint": "https://api.example.com/pro-search",
+      "timeout_seconds": 15,
+      "retry_count": 1
+    },
+    {
+      "name": "compute_stats",
+      "version": "1.0.5",
+      "contract_hash": "def456ghi789",
+      "endpoint": "https://api.example.com/stats",
+      "timeout_seconds": 5,
+      "retry_count": 3
+    }
+  ]
+}
